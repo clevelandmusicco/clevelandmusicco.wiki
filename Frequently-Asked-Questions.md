@@ -1,6 +1,6 @@
 ## Q. Why do your products have one of two different logos on them?
 
-**A.** We use two different logos because we have two different product lines: retail products like the Superior Overdrive, and DIY kits like the Hothouse. 
+**A.** We use two different logos because we have two different product lines: retail products like the [Midgeapocalypse Vintage Fuzz](https://clevelandmusicco.com/pedals/midgeapocalypse-fuzz/), and DIY kits like the [Hothouse](https://clevelandmusicco.com/hothouse-diy-digital-signal-processing-platform-kit/). 
 
 The retail products use this logo:
 
